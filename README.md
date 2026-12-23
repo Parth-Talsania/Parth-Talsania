@@ -2,7 +2,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero-mobile-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/hero-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" width="100%" alt="Parth Talsania. I turn messy data into answers people can use. Final-year AI/ML student in Ahmedabad. Python, computer vision, LLM systems.">
+  <img src="assets/hero-light.svg" width="100%" alt="Parth Talsania. I get computers to read floor plans, supplier quotes and rock layers. Final-year AI/ML student in Ahmedabad. Python, computer vision, LLM systems.">
 </picture>
 
 ## The path so far
