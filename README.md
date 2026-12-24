@@ -1,44 +1,57 @@
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero-mobile-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/hero-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" width="100%" alt="Parth Talsania. I get computers to read floor plans, supplier quotes and rock layers. Final-year AI/ML student in Ahmedabad. Python, computer vision, LLM systems.">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero-mobile-dark.webp">
+  <source media="(max-width: 600px)" srcset="assets/hero-mobile-light.webp">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.webp">
+  <img src="assets/hero-light.webp" width="100%" alt="Parth Talsania. I get computers to read floor plans, supplier quotes and rock layers.">
 </picture>
 
-I graduate in May 2027 with a B.Tech in Computer Science (AI/ML) from IAR University, and I'm **looking for a Python or AI role**.
+I'm a final-year B.Tech student in Computer Science (AI/ML) at IAR University in Ahmedabad. I graduate in May 2027 and I'm **looking for a Python or AI role**.
 
-In 2026 I led a team of five to **2nd place nationally at SAP Code Unnati** with ArchVision, interned at **L&T Heavy Engineering** and won a **Kaggle bronze medal**.
+<a href="https://linkedin.com/in/parth-talsania"><b>Message me on LinkedIn</b></a> &nbsp;·&nbsp; <a href="https://www.kaggle.com/certification/competitions/parthtalsania/rogii-wellbore-geology-prediction"><b>See my Kaggle certificate</b></a>
 
-<a href="https://linkedin.com/in/parth-talsania"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-linkedin-dark.svg"><img src="assets/button-linkedin-light.svg" height="40" alt="Message me on LinkedIn"></picture></a> <a href="https://www.kaggle.com/certification/competitions/parthtalsania/rogii-wellbore-geology-prediction"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-kaggle-dark.svg"><img src="assets/button-kaggle-light.svg" height="40" alt="See my Kaggle certificate"></picture></a>
+## What I've worked on
 
-## Selected work
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/house-dark.webp"><img align="left" src="assets/house-light.webp" width="350" alt="A small model of an open house with every room filled in blue"></picture>
 
-<a href="https://github.com/Parth-Talsania/Archvision">
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/archvision-mobile-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/archvision-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/archvision-dark.svg">
-  <img src="assets/archvision-light.svg" width="100%" alt="ArchVision: Reads a floor plan and lists every room, its label and its size. Found 69 of 72 rooms on plans it had never seen. YOLOv8, OCR, FastAPI, React.">
-</picture>
-</a>
+### ArchVision
 
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/lnt-mobile-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/lnt-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/lnt-dark.svg">
-  <img src="assets/lnt-light.svg" width="100%" alt="L&amp;T Heavy Engineering: Sped up and stabilised an AI system that reads supplier quotes. About 3x faster on files with 100+ rows. Python, Azure OpenAI, Document Intelligence.">
-</picture>
+Reads a floor plan and lists every room, its label and its size.
 
-<a href="https://github.com/Parth-Talsania/rogii-wellbore-geology">
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/kaggle-mobile-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/kaggle-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/kaggle-dark.svg">
-  <img src="assets/kaggle-light.svg" width="100%" alt="Kaggle bronze medal: Predicted the geology along a well from its sensor readings. Ranked 571 of 6,125 teams, top 10%. Python, LightGBM, XGBoost, CatBoost.">
-</picture>
-</a>
+**It found 69 of 72 rooms on plans it had never seen.** I led the team of five that built it, and it came 2nd nationally at SAP Code Unnati 2026.
 
-## Tech stack
+`YOLOv8` `OCR` `FastAPI` `React`
+
+[See the ArchVision code](https://github.com/Parth-Talsania/Archvision)
+
+<br clear="all">
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/quotes-dark.webp"><img align="right" src="assets/quotes-light.webp" width="350" alt="A small model of supplier quotes going through a scanner"></picture>
+
+### L&T Heavy Engineering, internship
+
+I sped up and stabilised an AI system that reads supplier quotes.
+
+**A file with 100+ rows went from about 45 minutes to 12–15.**
+
+`Python` `Azure OpenAI` `Document Intelligence`
+
+<br clear="all">
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/rock-dark.webp"><img align="left" src="assets/rock-light.webp" width="350" alt="A small model of rock layers with a well running through them"></picture>
+
+### Kaggle bronze medal
+
+Predicted the geology along a well from its sensor readings.
+
+**571st of 6,125 teams, in the top 10%.**
+
+`Python` `LightGBM` `XGBoost` `CatBoost`
+
+[See the competition code](https://github.com/Parth-Talsania/rogii-wellbore-geology)
+
+<br clear="all">
+
+## Tools I use
 
 **Languages:** `Python` `SQL` `C++`
 
@@ -46,11 +59,8 @@ In 2026 I led a team of five to **2nd place nationally at SAP Code Unnati** with
 
 **Apps and data:** `FastAPI` `React` `SQL Server` `SQLite` `Docker` `GitHub Actions`
 
-## The path so far
+## Before that
 
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/path-mobile-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/path-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/path-dark.svg">
-  <img src="assets/path-light.svg" width="100%" alt="2023: started B.Tech in AI/ML at IAR University. 2024: 1st in college C++ coding contest, Oracle Certified Generative AI Professional. 2026: 2nd at SAP Code Unnati, national; Kaggle bronze medal; L&amp;T Heavy Engineering intern. 2027: graduating in May, open to Python and AI roles.">
-</picture>
+- **2024:** 1st in my college's C++ coding contest
+- **2024:** Oracle Certified Generative AI Professional
+- **2023:** Started my B.Tech at IAR University
